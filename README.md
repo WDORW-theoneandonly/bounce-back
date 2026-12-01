@@ -27,13 +27,9 @@ You earn an extra heart every 1000 points (up to 5).
 
 One self-contained HTML file, plain JavaScript and canvas, no build step and no dependencies. Sound is generated with the Web Audio API. The only external request is Google Fonts, and the game falls back to system fonts if it can't load.
 
-## Run locally
+## UPDATES
 
-```
-python3 -m http.server
-```
-
-Then open http://localhost:8000.
+the file bounce-back-itch.zip is a file without bug fixes but the file bounce-back.zip is corrected so please stick to it
 
 ## License
 
